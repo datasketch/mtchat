@@ -1,0 +1,31 @@
+# Build outputs
+static/
+
+# Deno
+deno.lock
+
+# npm interop (Tailwind CLI needs nodeModulesDir: auto)
+node_modules/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local settings (per-machine tooling state)
+.claude/
+
+# Logs
+*.log
+
+# Local data (Phase 4+)
+data/
+
+# Env
+.env
+.env.local
