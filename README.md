@@ -72,7 +72,6 @@ mtchat/
 ├── deno-client.json           # client-only config (React JSX runtime)
 ├── README.md                  # this file
 ├── ROADMAP.md                 # the full phased plan
-├── DENO_HOW_TO.md             # Deno + Hono + React patterns reference
 └── CONTRIBUTING.md            # how to develop, test, and submit changes
 ```
 
